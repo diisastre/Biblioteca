@@ -1,6 +1,8 @@
+
 import { useState } from "react";
 
 import { books, genres } from "./data/books";
+import { emit } from "./lib/eventBus";
 
 import Header from "./components/Header";
 import FilterBar from "./components/FilterBar";
@@ -22,6 +24,46 @@ function App() {
 
   const totalLoans = emprestimos.length;
 
+  function handleBorrow(book) {
+    if (
+      !book.available ||
+      emprestimos.some((item) => item.id === book.id)
+    ) {
+      return;
+    }
+
+    setEmprestimos((current) => [...current, book]);
+
+    emit({
+      id: Date.now(),
+      message: `Você pegou o livro "${book.title}" emprestado.`,
+    });
+  }
+
+  function handleReturn(bookId) {
+    const book = emprestimos.find((item) => item.id === bookId);
+
+    if (!book) return;
+
+    setEmprestimos((current) =>
+      current.filter((item) => item.id !== bookId)
+    );
+
+    emit({
+      id: Date.now(),
+      message: `Você devolveu o livro "${book.title}".`,
+    });
+  }
+
+  function handleReserve(email) {
+    console.log(email);
+
+    emit({
+      id: Date.now(),
+      message: `Reserva solicitada com o e-mail ${email}.`,
+    });
+  }
+
   return (
     <div className={isDark ? "dark" : ""}>
       <div className="min-h-screen bg-[#fff7f9] dark:bg-[#291c24] transition-colors duration-300">
@@ -42,25 +84,19 @@ function App() {
             <BookGrid
               books={filteredBooks}
               emprestimos={emprestimos}
-              onBorrow={(book) =>
-                setEmprestimos((current) => [...current, book])
-              }
+              onBorrow={handleBorrow}
             />
           </div>
 
           <div id="emprestimos">
             <LoanPanel
               emprestimos={emprestimos}
-              onReturn={(bookId) =>
-                setEmprestimos((current) =>
-                  current.filter((book) => book.id !== bookId)
-                )
-              }
+              onReturn={handleReturn}
             />
           </div>
 
           <div id="reservas">
-            <ReservationForm onReserve={(email) => console.log(email)} />
+            <ReservationForm onReserve={handleReserve} />
           </div>
 
           <ActivityPanel />
