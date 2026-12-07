@@ -1,6 +1,7 @@
+
 function Footer() {
   return (
-    <footer className="bg-[#a64c69] text-white mt-10">
+    <footer className="bg-[#a64c69] text-white mt-10 dark:bg-[#291c24] transition-colors duration-300">
       <div className="max-w-7xl mx-auto px-5 py-8">
         <div className="text-center">
           <h2 className="text-xl font-serif font-bold">
