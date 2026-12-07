@@ -2,7 +2,7 @@
 import { useState } from "react";
 
 function BookCard({ book, isLoaned, onBorrow }) {
-  const { title, author, genre, pages, available } = book;
+  const { title, author, genre, pages, available, cover } = book;
 
   const [checking, setChecking] = useState(false);
   const [availabilityMessage, setAvailabilityMessage] = useState("");
@@ -29,13 +29,13 @@ function BookCard({ book, isLoaned, onBorrow }) {
 
   return (
     <article className="group bg-white border border-[#efc2d1] rounded-2xl p-4 shadow-sm hover:shadow-lg transition duration-300 dark:bg-[#3b2632] dark:border-[#684052]">
-      <div className="bg-[#f8dce5] rounded-xl h-48 flex items-center justify-center mb-4 overflow-hidden dark:bg-[#523344]">
-        <div className="w-28 h-36 bg-white rounded-lg shadow-md flex flex-col items-center justify-center border-2 border-[#edbfd0] group-hover:scale-105 transition duration-300 dark:bg-[#684052] dark:border-[#8b536c]">
-          <span className="text-3xl">🎀</span>
-          <span className="text-[#a64c69] font-serif font-bold text-center text-sm px-2 mt-2 dark:text-[#f8dce5]">
-            {title}
-          </span>
-        </div>
+
+      <div className="bg-[#f8dce5] rounded-xl h-56 flex items-center justify-center mb-4 overflow-hidden dark:bg-[#523344]">
+        <img
+          src={cover}
+          alt={`Capa do livro ${title}`}
+          className="h-full w-full object-contain group-hover:scale-105 transition duration-300"
+        />
       </div>
 
       <div className="space-y-2">

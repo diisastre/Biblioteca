@@ -14,7 +14,8 @@ export const books = [
     author: "Jane Austen",
     genre: "Romance",
     pages: 424,
-    available: true
+    available: true,
+    cover: "/img/orgEpreconceito.jpg"
   },
   {
     id: 2,
@@ -22,7 +23,8 @@ export const books = [
     author: "Ali Hazelwood",
     genre: "Romance",
     pages: 336,
-    available: true
+    available: true,
+    cover: "/img/hipoteseAmor.jpg"
   },
   {
     id: 3,
@@ -30,7 +32,8 @@ export const books = [
     author: "J.R.R. Tolkien",
     genre: "Fantasia",
     pages: 310,
-    available: false
+    available: false,
+    cover: "/img/hobbit.jpg"
   },
   {
     id: 4,
@@ -38,7 +41,8 @@ export const books = [
     author: "J.K. Rowling",
     genre: "Fantasia",
     pages: 223,
-    available: true
+    available: true,
+    cover: "/img/harryPotter.jpg"
   },
   {
     id: 5,
@@ -46,7 +50,8 @@ export const books = [
     author: "Frank Herbert",
     genre: "Ficção científica",
     pages: 680,
-    available: true
+    available: true,
+    cover: "/img/duna.jpg"
   },
   {
     id: 6,
@@ -54,7 +59,8 @@ export const books = [
     author: "George Orwell",
     genre: "Ficção científica",
     pages: 328,
-    available: false
+    available: false,
+    cover: "/img/1984.jpg"
   },
   {
     id: 7,
@@ -62,7 +68,8 @@ export const books = [
     author: "Stephen King",
     genre: "Suspense",
     pages: 464,
-    available: true
+    available: true,
+    cover: "/img/oIluminado.jpg"
   },
   {
     id: 8,
@@ -70,7 +77,8 @@ export const books = [
     author: "Gillian Flynn",
     genre: "Suspense",
     pages: 448,
-    available: true
+    available: true,
+    cover: "/img/garotaExemplar.jpg"
   },
   {
     id: 9,
@@ -78,7 +86,8 @@ export const books = [
     author: "Markus Zusak",
     genre: "Drama",
     pages: 480,
-    available: true
+    available: true,
+    cover: "/img/aMeninaLivro.jpg"
   },
   {
     id: 10,
@@ -86,6 +95,7 @@ export const books = [
     author: "R.J. Palacio",
     genre: "Drama",
     pages: 320,
-    available: false
+    available: false,
+    cover: "/img/extraordinario.jpg"
   }
 ];
