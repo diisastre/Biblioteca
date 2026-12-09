@@ -46,12 +46,12 @@ export const books = [
   },
   {
     id: 5,
-    title: "Duna",
-    author: "Frank Herbert",
-    genre: "Ficção científica",
-    pages: 680,
+    title: "Melhor do que nos filmes",
+    author: "Lynn Painter",
+    genre: "Romance",
+    pages: 320,
     available: true,
-    cover: "/img/duna.jpg"
+    cover: "/img/melhorDoQueFilme.jpg"
   },
   {
     id: 6,
@@ -64,12 +64,12 @@ export const books = [
   },
   {
     id: 7,
-    title: "O Iluminado",
-    author: "Stephen King",
-    genre: "Suspense",
-    pages: 464,
+    title: "A Metamorfose",
+    author: "Franz Kafka",
+    genre: "Ficção",
+    pages: 96,
     available: true,
-    cover: "/img/oIluminado.jpg"
+    cover: "/img/metamorfose.jpg"
   },
   {
     id: 8,
@@ -97,5 +97,26 @@ export const books = [
     pages: 320,
     available: false,
     cover: "/img/extraordinario.jpg"
+  },
+
+  {
+    id: 11,
+    title: "O Jantar Secreto",
+    author: "Raphael Montes",
+    genre: "Suspense",
+    pages: 416,
+    available: true,
+    cover: "/img/jantarSecreto.jpg"
+  },
+
+  {
+    id: 12,
+    title: "Um de Nós Está Mentindo",
+    author: "Karen M. McManus",
+    genre: "Drama",
+    pages: 368,
+    available: true,
+    cover: "/img/umEstaMentindo.jpg"
   }
+
 ];
